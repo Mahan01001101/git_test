@@ -1,2 +1,2 @@
-def say_hi():
-    print("hello!")
+def say_hi(name):
+    print(f"hello! {name}")
